@@ -1,192 +1,124 @@
-# Shubham Madaye
+# 👋 Hi, I'm Shubham Madaye
 
-\<h3 align="center">Aspiring AI Engineer | Machine Learning | Data Science | Software Development\</h3>
+### 💻 Aspiring AI Engineer | Machine Learning | Data Science | Full-Stack Development
 
-\<p align="center">
-&#x20; \<a href="[https://shubhammadaye.xyz](https://shubhammadaye.xyz)">Portfolio\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/shubham-madaye-459638321/](https://www.linkedin.com/in/shubham-madaye-459638321/)">LinkedIn\</a> •
-&#x20; \<a href="[https://github.com/ShubhamMadaye](https://github.com/ShubhamMadaye)">GitHub\</a>
-\</p>
+I’m a Computer Engineering student who enjoys turning ideas into practical software, building intelligent systems, and discovering meaningful insights from data.
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Systems;Turning+Data+Into+Insights;Developing+Full-Stack+Applications](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=17\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Systems;Turning+Data+Into+Insights;Developing+Full-Stack+Applications)" alt="Typing SVG" />
-\</p>
-
-```bash
-$ whoami
-Shubham Madaye
-
-$ interests
-AI Engineering | Machine Learning | Data Science
-Data Analytics | Full-Stack Development
-
-$ status
-Learning. Building. Experimenting. Improving.
-```
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://shubhammadaye.xyz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-madaye-459638321/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShubhamMadaye)
 
 ---
 
-## `01 / ABOUT ME`
+## 🚀 About Me
 
-I'm a Computer Engineering student passionate about building intelligent applications, developing machine learning solutions, extracting meaningful insights from data, and engineering scalable software systems.
+- 🎓 Computer Engineering student (2023–2027).
+- 🤖 Interested in AI Engineering, Machine Learning and Generative AI.
+- 📊 Exploring Data Science, Data Analytics and causal decision-making.
+- 🌐 Building full-stack applications and backend systems.
+- 🛠️ I enjoy experimenting, solving problems and learning by building.
+- 🎯 Focused on creating practical projects that solve real-world problems.
 
-My interests span Artificial Intelligence, Generative AI, Machine Learning, Data Science, Data Analytics, and Full-Stack Development.
+---
 
-I enjoy working across the complete development lifecycle — from data exploration and model development to backend engineering and user-facing applications.
+## 🧰 Technologies & Tools
 
-```python
-developer = {
-    "name": "Shubham Madaye",
-    "education": "Computer Engineering",
-    "interests": [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Generative AI & AI Agents",
-        "Data Science & Analytics",
-        "Full-Stack Development"
-    ],
-    "goal": "Build practical, impactful technology"
-}
-```
+**Languages**
 
-## `02 / TECH STACK`
-
-**Programming Languages**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,kotlin,js,ts,html,css&theme=dark](https://skillicons.dev/icons?i=python,java,kotlin,js,ts,html,css\&theme=dark)" alt="Programming languages" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **AI, Machine Learning & Data Science**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn\&theme=dark)" alt="Machine learning technologies" />
-\</p>
-
-`Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Jupyter` · `LLMs` · `RAG` · `AI Agents`
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 **Web & Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nodejs,fastapi,flask,tailwind\&theme=dark)" alt="Web development technologies" />
-\</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Mobile Development**
+**Databases, Mobile & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=androidstudio&theme=dark](https://skillicons.dev/icons?i=androidstudio\&theme=dark)" alt="Android development" />
-\</p>
-
-`Kotlin` · `Jetpack Compose` · `Flutter`
-
-**Databases & Developer Tools**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,vscode,linux\&theme=dark)" alt="Developer tools" />
-\</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ---
 
-## `03 / FEATURED PROJECTS`
+## 🌟 Featured Projects
 
-A selection of projects demonstrating my work across AI engineering, machine learning, data science, analytics, and software development.
+A selection of projects across AI, machine learning, data science, analytics and software development.
 
-### 01. Self-Healing AI Execution Engine
+### 🤖 AI & Intelligent Systems
 
-An autonomous workflow execution system designed to detect failures, diagnose root causes, and plan targeted recovery actions instead of blindly retrying failed operations.
+| Project | Description | Repository |
+|---|---|---|
+| **Self-Healing AI Execution Engine** | An AI-oriented execution system focused on detecting workflow failures and supporting recovery. | [View Project](https://github.com/ShubhamMadaye/Self-Healing-AI-Execution-Engine) |
+| **CogniCompanion** | An elderly-care platform combining medication adherence, medication safety and caregiver coordination. | [View Project](https://github.com/ShubhamMadaye/cognicompanion-) |
 
-`Python` `FastAPI` `LLMs` `SQLite` `Workflow Orchestration`
+### 📊 Data Science & Analytics
 
-[View Repository](https://github.com/ShubhamMadaye/Self-Healing-AI-Execution-Engine)
+| Project | Description | Repository |
+|---|---|---|
+| **Customer Intelligence & Causal Decision Engine** | Customer intelligence project exploring causal analysis and marketing decision-making. | [View Project](https://github.com/ShubhamMadaye/Customer-Intelligence-Causal-Decision-Engine) |
+| **Financial Market Intelligence Platform** | Investigates whether financial news sentiment adds predictive value to stock-market analysis. | [View Project](https://github.com/ShubhamMadaye/Financial-Market-Intelligence-Platform) |
+| **Customer Churn Predictions** | A machine learning project focused on customer churn prediction. | [View Project](https://github.com/ShubhamMadaye/churn-predictions) |
 
-### 02. CogniCompanion
+### 🌐 Software & Application Development
 
-An integrated elderly-care platform combining medication adherence, medication safety, cognitive assistance, and caregiver coordination through Android and web applications.
-
-`Kotlin` `Jetpack Compose` `FastAPI` `React` `PostgreSQL`
-
-[View Repository](https://github.com/ShubhamMadaye/cognicompanion-)
-
-### 03. Customer Intelligence & Causal Decision Engine
-
-A data-driven customer intelligence system exploring causal inference and uplift modeling to identify customers whose purchasing decisions can be influenced by marketing interventions.
-
-`Python` `Causal Inference` `EconML` `Pandas` `Streamlit`
-
-[View Repository](https://github.com/ShubhamMadaye/Customer-Intelligence-Causal-Decision-Engine)
-
-### 04. Financial Market Intelligence Platform
-
-An end-to-end data science pipeline investigating whether financial news sentiment provides additional predictive information for stock returns and future realized volatility.
-
-`Python` `NLP` `XGBoost` `Time-Series Analysis` `SHAP`
-
-[View Repository](https://github.com/ShubhamMadaye/Financial-Market-Intelligence-Platform)
-
-### 05. BhoomiDrishti
-
-A predictive decision-support platform for land acquisition risk analysis, combining machine learning, geospatial intelligence, explainability, and field-level intervention workflows.
-
-`Python` `React` `FastAPI` `Flutter` `PostgreSQL` `SHAP`
-
-*Prototype currently uses synthetic demonstration data.*
-
-[View Repository](https://github.com/ShubhamMadaye/BhoomiDrishti)
-
-### 06. Rosy AI Mock Interviewer
-
-An interview practice application focused on providing an interactive mock interview experience.
-
-`Python` `Application Development`
-
-[View Repository](https://github.com/ShubhamMadaye/Rosy-Ai-interviewer)
-
-### 07. Customer Churn Analysis
-
-A customer analytics project focused on understanding customer churn through data cleaning, exploratory analysis, segmentation, and business-oriented insights.
-
-`Python` `SQL` `Pandas` `SQLite` `Data Analytics`
-
-[View Repository](https://github.com/ShubhamMadaye/churn-predictions)
-
-### 08. Rosy Assistant
-
-A native Android voice assistant integrating with Android's VoiceInteractionService framework, with optional wake-word detection and on-device text-to-speech.
-
-`Kotlin` `Android` `Voice Interaction` `Text-to-Speech`
-
-[View Repository](https://github.com/ShubhamMadaye/Rosy-Assistant-)
+| Project | Description | Repository |
+|---|---|---|
+| **BhoomiDrishti** | A land-acquisition risk and decision-support platform using machine learning and explainability. | [View Project](https://github.com/ShubhamMadaye/BhoomiDrishti) |
+| **Rosy AI Interviewer** | An application designed for mock interview practice. | [View Project](https://github.com/ShubhamMadaye/Rosy-Ai-interviewer) |
+| **Rosy Assistant** | An Android assistant project exploring voice interaction capabilities. | [View Project](https://github.com/ShubhamMadaye/Rosy-Assistant-) |
 
 ---
 
-## `04 / GITHUB ANALYTICS`
+## 📈 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ShubhamMadaye&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ShubhamMadaye\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://streak-stats.demolab.com?user=ShubhamMadaye&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ShubhamMadaye\&theme=tokyonight\&hide_border=true)" alt="GitHub streak" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ShubhamMadaye&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<p align="center">   \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamMadaye&layout=compact&theme=tokyonight&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamMadaye\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10)" alt="Most used languages" />   \<img width="48%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShubhamMadaye&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ShubhamMadaye\&theme=tokyonight)" alt="Contribution summary" /> \</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=ShubhamMadaye&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=ShubhamMadaye&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=ShubhamMadaye\&theme=tokyo-night\&hide_border=true)" alt="GitHub contribution activity" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamMadaye&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
----
-
-## `05 / CURRENTLY EXPLORING`
-
-```text
-[+] Machine Learning Engineering
-[+] Deep Learning & PyTorch
-[+] Generative AI & LLM Applications
-[+] Retrieval-Augmented Generation
-[+] Agentic AI Systems
-[+] Data Science & Causal Inference
-[+] Backend Architecture & Scalable Applications
-```
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ShubhamMadaye&theme=tokyo-night&hide_border=true)
 
 ---
 
-## `06 / CONNECT`
+## 🌱 Currently Exploring
 
-I'm interested in connecting with developers, engineers, and people working across AI, machine learning, data science, and software development.
+- Generative AI, LLM applications and AI agents
+- Machine Learning and Deep Learning
+- Retrieval-Augmented Generation (RAG)
+- Data Science and causal inference
+- Backend engineering and scalable applications
+- Building better end-to-end software products
 
-\<p align="center">   \<a href="[https://github.com/ShubhamMadaye](https://github.com/ShubhamMadaye)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/shubham-madaye-459638321/](https://www.linkedin.com/in/shubham-madaye-459638321/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://shubhammadaye.xyz](https://shubhammadaye.xyz)">     \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />   \</a> \</p>
+---
 
-\<p align="center">   \<sub>Code. Learn. Build. Iterate.\</sub> \</p>
+## 🤝 Let's Connect
+
+I'm open to connecting with developers, engineers and people working in AI, Machine Learning, Data Science and Software Development.
+
+- 🌐 **Portfolio:** [shubhammadaye.xyz](https://shubhammadaye.xyz)
+- 💼 **LinkedIn:** [Shubham Madaye](https://www.linkedin.com/in/shubham-madaye-459638321/)
+- 🐙 **GitHub:** [@ShubhamMadaye](https://github.com/ShubhamMadaye)
+
+---
+
+⭐ *Thanks for visiting my profile. Feel free to explore my repositories and connect!* 
